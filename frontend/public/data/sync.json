@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-02T14:46:44.900123Z",
+  "synced_at": "2026-12-03T19:13:01.682447Z",
   "bookings": [
     {
       "id": 18588939,
@@ -3735,9 +3735,9 @@
       "channel_color": "#10b981",
       "external_reference": "22773624",
       "booking_date": "2026-08-28",
-      "checkin_date": "2027-01-10",
+      "checkin_date": "2027-02-01",
       "checkout_date": "2027-07-16",
-      "nights": 187,
+      "nights": 165,
       "guest_name": {
         "first_name": "Mauela",
         "last_name": "Thiele",
@@ -3751,7 +3751,7 @@
       "guest_count": 6,
       "adults": 6,
       "children": 0,
-      "daily_rate": 161.44,
+      "daily_rate": 182.97,
       "cleaning_fee": 0,
       "discount_percent": 0,
       "total_price": 30190.05,
@@ -3793,9 +3793,9 @@
       "channel_color": "#10b981",
       "external_reference": "22773745",
       "booking_date": "2026-08-28",
-      "checkin_date": "2027-01-10",
+      "checkin_date": "2027-01-17",
       "checkout_date": "2027-07-16",
-      "nights": 187,
+      "nights": 180,
       "guest_name": {
         "first_name": "Manuela",
         "last_name": "Thiele",
@@ -3809,7 +3809,7 @@
       "guest_count": 7,
       "adults": 7,
       "children": 0,
-      "daily_rate": 174.94,
+      "daily_rate": 181.74,
       "cleaning_fee": 0,
       "discount_percent": 0,
       "total_price": 32713.32,
